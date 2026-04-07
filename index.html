@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ini adalah h1</h1>
+    <h2>Ini adalah h2</h2>
+    <h3>Ini adalah h3</h3>
+
+    <p>Ini adalah paragraf</p>
+
+    <br>Ini adalah br</br>
+    <hr></hr>
+
+    <ol>
+        <li>Pemanasan</li>
+        <li>Latihan</li>
+        <li>Pertandingan</li>
+    </ol>
+
+    <ul>
+        <li>Pisang</li>
+        <li>Apel</li>
+        <li>Mangga</li>
+    </ul>
+    <a href="https://www.google.com/">Berikut adalah link Google</a><br><br>
+
+        <h2>Form pendaftaran</h2>
+
+        <form onsubmit="return validasiForm()">
+
+            <!--Nama-->
+            <label>Nama:</label><br>
+            <input type="text" id="nama"
+            required><br><br>
+
+            <!--Email-->
+            <label>Email:</label><br>
+            <input type="email" id="email" 
+            required><br><br>
+            
+            <!--Password-->
+            <label>Password:</label><br> 
+            <input type="password" id="password" 
+            required><br><br> 
+
+            <!--Radio Button-->
+            <label>Jenis Kelamin:</label><br>
+            <input type="radio" name="jk"
+            value="Laki-laki" required> Laki-laki<br>
+            <input type="radio" name="jk"
+            value="Perempuan" required> Perempuan<br><br>
+
+            <!--Checkbox-->
+            <label>Hobi:</label><br>
+            <input type="checkbox" name="hobi"> Membaca<br>
+            <input type="checkbox" name="hobi"> Berenang<br>
+            <input type="checkbox" name="hobi"> Sepak Bola<br><br>
+
+            <!--Submit-->
+            <button type="submit">Kirim</button>
+
+            </form>
+
+            <script>
+                function validasiForm(){
+                    let nama = document.getElementById("nama").value;
+                    let email = document.getElementById("email").value;
+                    let password = document.getElementById("password").value;
+
+                    if(nama === "" || email === "" || password === ""){
+                        alert("Semua field harus diisi!");
+                        return false;
+                    }
+
+                    alert("Form berhasil dikirim!");
+                    return true;
+                    }
+            </script><br><br>
+
+            <!--Header-->
+            <header>
+                <h1>Website Saya</h1>
+                <p>Selamat datang di Website sederhana saya</p>
+            </header><br>
+
+            <!--Navigasi-->
+            <nav>
+                <a href="#">Home</a>|
+                <a href="#">Tentang</a>|
+                <a href="#">Kontak</a>
+            </nav><br>
+
+            <!--Konten Utama-->
+            <main>
+
+                <!--Section-->
+                 <section>  
+                <h2>Artikel Terbaru</h2>
+
+                <!--Article-->
+                    <article>
+                    <h3>Belajar HTML Dasar</h3>
+                    <p>HTML adalah bahasa dasar untuk membuat website.</p>
+                    </article>
+
+                    <article>
+                    <h3>Belajar CSS</h3>
+                    <p>CSS digunakan untuk mempercantik website.</p>
+                    </article>
+                </section>
+            </main>
+
+            <!--Footer-->
+            <footer>
+                <p>&copy; 2026 Website Saya</p>
+            </footer>
+                
+</body>
+</html>
